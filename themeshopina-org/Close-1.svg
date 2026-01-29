@@ -1,0 +1,9 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="64" height="64"><defs><symbol id="close_thin" viewBox="0 0 64 64">
+    <title>Close</title>
+    <g fill="none" stroke="#010101" stroke-miterlimit="10" stroke-width="5">
+      <line x1="9.37" x2="54.63" y1="9.37" y2="54.63"></line>
+      <line x1="9.37" x2="54.63" y1="54.63" y2="9.37"></line>
+    </g>
+  </symbol></defs>
+  <use xlink:href="#close_thin"></use>
+</svg>

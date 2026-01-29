@@ -1,0 +1,10 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="20" height="20"><defs><symbol id="collection" viewBox="0 0 11 9">
+    <title>Add to Collection</title>
+    <polygon points="0 1.18461536 9.05384614 1.18461536 9.05384614 0 0 0"></polygon>
+    <polygon points="0 6.26153844 4.52692307 6.26153844 4.52692307 5.07692308 0 5.07692308"></polygon>
+    <polygon points="5.92307692 6.26153844 11 6.26153844 11 5.07692308 5.92307692 5.07692308"></polygon>
+    <polygon transform="translate(8.461538, 5.669231) rotate(-270.000000) translate(-8.461538, -5.669231) " points="5.92307692 6.26153844 11 6.26153844 11 5.07692308 5.92307692 5.07692308"></polygon>
+    <polygon points="0 3.7230769 6.76923077 3.7230769 6.76923077 2.53846154 0 2.53846154"></polygon>
+  </symbol></defs>
+  <use xlink:href="#collection"></use>
+</svg>
